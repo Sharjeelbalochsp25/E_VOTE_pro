@@ -1,0 +1,52 @@
+# Compiled source files
+*.obj
+*.exe
+*.dll
+*.lib
+*.pdb
+
+# Precompiled headers
+*.pch
+
+# Compiled Static Libraries
+*.a
+*.la
+*.lo
+
+# Compiled Dynamic Libraries
+*.so
+*.dylib
+
+# Build directories
+Debug/
+Release/
+x64/
+x86/
+
+# Visual Studio files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Visual Studio cache
+.vs/
+*.vcxproj.filters
+*.vcxproj.user
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.ipch
+*.db
+*.opendb
+*.idb
+*.tlog
+
+# Other
+*.cache
+*.ncb
+*.aps
+*.res
